@@ -1,0 +1,19 @@
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:rz="https://rz-food.com/updates/v1">
+  <channel>
+    <title>La Parmigiana Windows</title>
+    <item>
+      <title>Version 0.28.0</title>
+      <description>Version de préparation 0.28.0 — non publiée.
+Dictée : transcription conservée, propositions d’adresses à vérifier, correction manuelle.
+Paramètres : mises à jour signées Test/Stable, installation différée pendant le service, retour à la version précédente.
+Transport et modèles d’impression conservés.
+</description>
+      <sparkle:channel>stable</sparkle:channel>
+      <rz:application>be.laparmigiana.admin.windows</rz:application>
+      <rz:server-contract>0262</rz:server-contract>
+      <rz:minimum-windows-build>17763</rz:minimum-windows-build>
+      <rz:sha256>757F79A0E6DB321E610B10D2D87778D9C6B9A982D71E690DDFF318AAF51EDC1F</rz:sha256>
+      <enclosure url="https://github.com/radoraza-hash/parmigiana-admin-releases/releases/download/v0.28.0/Parmigiana.Admin.Windows-0.28.0.zip" length="2333528" type="application/octet-stream" sparkle:version="0.28.0" sparkle:os="windows" sparkle:signature="YwGu4sTkM10g3jBe8BP+QrJhdAznTPcM1JhlVfLhp468trm3Zn2TqoldjfC2IZKaY/rBSg/niwJwcrVXKiaLDg==" />
+    </item>
+  </channel>
+</rss>
