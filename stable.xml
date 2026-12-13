@@ -2,18 +2,20 @@
   <channel>
     <title>La Parmigiana Windows</title>
     <item>
-      <title>Version 0.28.0</title>
-      <description>Version de préparation 0.28.0 — non publiée.
-Dictée : transcription conservée, propositions d’adresses à vérifier, correction manuelle.
-Paramètres : mises à jour signées Test/Stable, installation différée pendant le service, retour à la version précédente.
-Transport et modèles d’impression conservés.
+      <title>Version 0.28.1</title>
+      <description>Correctif localise aux options de Caisse : petites cases visibles et coche orange.
+Le defilement tactile des options annule la selection des 3 unites WPF de mouvement.
+Le seuil precedent de 8 unites reste inchange pour Caisse et Historique.
+Un appui bref coche ou decoche une fois. Un geste parti en defilement ne selectionne rien meme s'il revient au point de depart.
+Tarifs, groupes obligatoires, quantites, notes, impression et connexion inchanges.
+Validation automatique hors ligne et gestes tactiles simules. Confirmation au doigt encore necessaire.
 </description>
       <sparkle:channel>stable</sparkle:channel>
       <rz:application>be.laparmigiana.admin.windows</rz:application>
       <rz:server-contract>0262</rz:server-contract>
       <rz:minimum-windows-build>17763</rz:minimum-windows-build>
-      <rz:sha256>757F79A0E6DB321E610B10D2D87778D9C6B9A982D71E690DDFF318AAF51EDC1F</rz:sha256>
-      <enclosure url="https://github.com/radoraza-hash/parmigiana-admin-releases/releases/download/v0.28.0/Parmigiana.Admin.Windows-0.28.0.zip" length="2333528" type="application/octet-stream" sparkle:version="0.28.0" sparkle:os="windows" sparkle:signature="YwGu4sTkM10g3jBe8BP+QrJhdAznTPcM1JhlVfLhp468trm3Zn2TqoldjfC2IZKaY/rBSg/niwJwcrVXKiaLDg==" />
+      <rz:sha256>884830D009BD18BACF2EAB04776A32CDB3F132DE56200727ACC001F53D7C0D9C</rz:sha256>
+      <enclosure url="https://github.com/radoraza-hash/parmigiana-admin-releases/releases/download/v0.28.1/Parmigiana.Admin.Windows-0.28.1.zip" length="2334731" type="application/octet-stream" sparkle:version="0.28.1" sparkle:os="windows" sparkle:signature="7a8n6z2duKG7RwZKRPjQuSllQW8T3iTx6Xjay3qdsa4CaFTf6PQZ7dV4fQ4xCvwG5Twjlj064CW8eRxjUwSJDg==" />
     </item>
   </channel>
 </rss>

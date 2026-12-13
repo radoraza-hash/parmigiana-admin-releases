@@ -1,9 +1,9 @@
 {
-  "version": "0.28.0",
+  "version": "0.28.1",
   "channel": "stable",
-  "package": "Parmigiana.Admin.Windows-0.28.0.zip",
-  "sha256": "757F79A0E6DB321E610B10D2D87778D9C6B9A982D71E690DDFF318AAF51EDC1F",
-  "bytes": 2333528,
+  "package": "Parmigiana.Admin.Windows-0.28.1.zip",
+  "sha256": "884830D009BD18BACF2EAB04776A32CDB3F132DE56200727ACC001F53D7C0D9C",
+  "bytes": 2334731,
   "promoted_from": "test",
   "recompiled": false
 }
