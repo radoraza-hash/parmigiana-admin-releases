@@ -1,0 +1,6 @@
+.env*
+*.pfx
+*.jks
+private*
+*.dpapi
+*.wav
